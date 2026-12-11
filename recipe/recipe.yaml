@@ -3,16 +3,15 @@ schema_version: 1
 
 context:
   name: openlineage-sql
-  version: "1.55.0"
-  python_min: '3.10'
+  version: "1.56.0"
 
 package:
   name: ${{ name|lower }}
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/openlineage_sql-${{ version }}.tar.gz
-  sha256: 51901e5b442409341badb7c1a7c2b3961a6df7a80d7ad70528aef2ff47a6394b
+  url: https://files.pythonhosted.org/packages/source/o/openlineage-sql/openlineage_sql-${{ version }}.tar.gz
+  sha256: 4a9945b137c01674d5cf0dbb2709030843dcdd205a7873ee630f33ea1d35580d
 
 build:
   number: 0
